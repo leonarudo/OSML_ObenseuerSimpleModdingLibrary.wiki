@@ -7,4 +7,8 @@
 Written in C# and targeting .NET Standard 2.1, this library provides a streamlined framework for mod developers to enhance and extend the game's functionality with ease.
 
 # Wiki
-*comming soon...*
+- [Installation Guide](https://github.com/BoettcherDasOriginal/OSML_ObenseuerSimpleModdingLibrary/wiki/Installation-Guide)
+- [Library Documentation](https://github.com/BoettcherDasOriginal/OSML_ObenseuerSimpleModdingLibrary/wiki/Library-Documentation)
+
+# Guides
+*coming soon...*
