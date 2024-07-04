@@ -11,4 +11,4 @@ Written in C# and targeting .NET Standard 2.1, this library provides a streamlin
 - [Library Documentation](https://github.com/BoettcherDasOriginal/OSML_ObenseuerSimpleModdingLibrary/wiki/Library-Documentation)
 
 # Guides
-*coming soon...*
+- [Furniture Guide](https://github.com/BoettcherDasOriginal/OSML_ObenseuerSimpleModdingLibrary/wiki/Furniture-Guide) *OSML Code Base 04.07.2024*
