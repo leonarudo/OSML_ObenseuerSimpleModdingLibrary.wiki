@@ -1,3 +1,5 @@
+***As of the OSML Code Base on 04.07.2024***
+
 # 1. Setup your project
 ## Visual Studio (or any c# editor)
 If you use Visual Studio 2022 choose: home -> new Project -> class library -> Framework: .NET Standart 2.1
