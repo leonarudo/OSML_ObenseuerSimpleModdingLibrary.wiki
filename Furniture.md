@@ -16,6 +16,7 @@
 - **category:** The category of the Furniture
 - **restrictedAreas:** Restricted areas to build the furniture -> Allowed to put everywhere if empty
 - **displayStyle:** Should it be positioned like a normal furniture or like a painting or ceiling object?
+- **placeType:** Where (Wall, Floor, etc.) can the furniture be placed?
 - **displayRotationY:** Display rotation on the Y-Achses
 
 ## Example JSON
@@ -37,6 +38,7 @@
 	],
 	
 	"displayStyle": "Default",
+        "placeType": "all",
 	"displayRotationY": 0
 }
 ```
@@ -79,3 +81,10 @@
 - Workshop
 - Outside
 - Greenhouse
+
+### Furniture Place Type
+- all
+- floor
+- wall
+- ceiling
+- floorAndWall
