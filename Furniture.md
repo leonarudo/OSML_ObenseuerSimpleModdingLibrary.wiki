@@ -88,3 +88,57 @@
 - wall
 - ceiling
 - floorAndWall
+
+# Furniture Handler
+The Furniture Handler Attribute allows you to add custom scripts to your furniture prefab!
+
+The Handler function is called every time the furniture gets loaded!
+
+## Example
+```c#
+[FurnitureHandler("YourFurnitureName")]
+public static Furniture ExampleHandler(Furniture furniture)
+{
+    // ... -> do something with the fresh loaded furniture like furniture.prefab.AddComponent<T>()
+
+    return furniture;
+}
+```
+
+# Furniture Shop Restock Handler
+The Furniture Shop Restock Handler Attribute allows you to add your furniture every time a restock event occurs
+
+## Enum FurnitureShopName
+- **None** -> Debug enum
+- **OneStopShop** -> One Stop Shop
+- **MoebelmannFurnitures** -> Möbelmann Furnitures
+- **SamuelJonasson** -> Jonasson's Shop
+
+## Example
+```c#
+[FurnitureShopRestockHandler("YoureModNameOrAnyID")]
+public static List<BuildingSystem.FurnitureInfo> ExampleFurnitureShopRestockHandler(FurnitureShopName name)
+{
+    List<BuildingSystem.FurnitureInfo> restock = new List<BuildingSystem.FurnitureInfo>();
+    Dictionary<Furniture,int> furnitures = new Dictionary<Furniture,int>();
+
+    // ... -> get & add your custom furniture to furnitures (furnitures.Add(Furniture, amount))
+
+    // Add Furnitures to restock
+    foreach(var furPairs in furnitures)
+    {
+        Furniture f = furPairs.Key;
+        int amount = furPairs.Value;
+
+        TaskItem taskItem = (TaskItem)ScriptableObject.CreateInstance(typeof(TaskItem));
+        taskItem.itemName = f.title;
+        taskItem.itemDetails = f.details;
+        taskItem.image = f.image;
+        taskItem.itemType = TaskItem.Type.Furnitures;
+
+        restock.Add(new BuildingSystem.FurnitureInfo(f, taskItem, null, amount, null));
+    }
+
+    return restock;
+}
+```
