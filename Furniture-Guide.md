@@ -1,5 +1,3 @@
-***As of the OSML Code Base on 04.07.2024***
-
 # 1. Setup your project
 ## Visual Studio (or any c# editor)
 If you use Visual Studio 2022 choose: home -> new Project -> class library -> Framework: .NET Standart 2.1
@@ -89,4 +87,6 @@ When your ready with your code, compile it and add it into a OSLoader mods folde
 # 5. Finish
 Your Furniture should work and get loaded when you load a safe!
 
-**IMPORTANT:** AssetBundles DONT accept CUSTOM Scripts! A feature allowing u to add custom scripts to your furniture will be added later on to OSML!
+If you want to add it to a shop, see [Furniture Shop Restock Handler](https://github.com/BoettcherDasOriginal/OSML_ObenseuerSimpleModdingLibrary/wiki/Furniture#furniture-shop-restock-handler) for more info!
+
+**IMPORTANT:** AssetBundles DONT accept CUSTOM Scripts! See [Furniture Handler](https://github.com/BoettcherDasOriginal/OSML_ObenseuerSimpleModdingLibrary/wiki/Furniture#furniture-handler) for custom script adding!
